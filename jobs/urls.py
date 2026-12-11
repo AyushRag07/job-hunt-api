@@ -8,6 +8,7 @@ from .views import (
     apply_to_job, my_applications, view_applications, update_application_status,
 )
 
+
 urlpatterns = [
     # Job endpoints
     path('jobs/', list_jobs, name='list_jobs'),

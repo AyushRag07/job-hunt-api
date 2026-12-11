@@ -5,6 +5,12 @@ Main URL configuration for the Job Board API project.
 from django.contrib import admin
 from django.urls import path, include
 from jobs.views import page_login, page_register, page_jobs,page_recruiter, page_my_applications
+from rest_framework_simplejwt.views import (
+    TokenObtainPairView,
+    TokenRefreshView,
+)
+
+
 
 
 urlpatterns = [
@@ -24,4 +30,5 @@ urlpatterns = [
     path('jobs/', page_jobs, name='page_jobs'),
     path('recruiter/', page_recruiter, name='page_recruiter'),
     path('my-applications/', page_my_applications, name='page_my_applications'),
+
 ]
